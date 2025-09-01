@@ -1,0 +1,46 @@
+/* Base resets for a professional app layout */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: #f4f6fb; /* matches theme background default */
+  color: #213547;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Print adjustments remain */
+@media print {
+  nav, .read-the-docs, .song-list, .main-content > :not(.print-song), button, a[href], h3, ul, .related-songs, .search-input, select, input, .setlist-controls {
+    display: none !important;
+  }
+  .print-song {
+    display: block !important;
+    background: none !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-size: 1.2em;
+  }
+  body, #root {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
